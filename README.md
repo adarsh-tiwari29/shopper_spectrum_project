@@ -1,8 +1,10 @@
 #  Shopper Spectrum: E-commerce Analytics & Recommendation System
+
 ![Python](https://img.shields.io/badge/Python-3.14-blue.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B.svg)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Scikit--Learn-orange.svg)
 ![Status](https://img.shields.io/badge/Status-Live-success.svg)
+
 Shopper Spectrum is an end-to-end Data Science project designed to optimize e-commerce business strategies through **Customer Segmentation** and **Product Recommendation**.
 
 ##  Live Demo
